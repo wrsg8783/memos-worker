@@ -16,4 +16,3 @@ database_name = "memos-worker-db"
 binding = "NOTES_KV"
 id = "e18fc651ee8e47d89ceaca1a09503957"
 preview_id = "memos-worker-kv"
-
